@@ -1,7 +1,7 @@
 # Finding the Faulty Sensor: Anomaly Detection and Attribution for UAV State Estimation
 
 Code for the paper *Finding the Faulty Sensor: Anomaly Detection and Attribution for UAV State Estimation*
-(Valisoa Andriafalimanana, 2026). Preprint: [Zenodo DOI]
+(Valisoa Andriafalimanana, 2026). Preprint: https://doi.org/10.5281/zenodo.25556421
 
 The code converts the real PX4 flight logs of the public UAV-SEAD dataset into one-second records,
 trains a sensor-group network (SGN), a Random Forest and a self-supervised consistency detector,
@@ -58,7 +58,7 @@ All design choices (splits, metrics, combination) were fixed on the development 
 If you use this code, please cite the paper:
 
     Andriafalimanana, V. (2026). Finding the Faulty Sensor: Anomaly Detection and Attribution for
-    UAV State Estimation. Preprint. [Zenodo DOI]
+    UAV State Estimation. Preprint. Zenodo. https://doi.org/10.5281/zenodo.25556421
 
 ## Licence
 
