@@ -1,0 +1,6 @@
+numpy
+pandas
+scikit-learn>=1.0
+torch
+pyulog
+huggingface_hub
